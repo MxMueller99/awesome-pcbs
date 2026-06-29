@@ -55,6 +55,7 @@ A curated list of awesome open-source PCB projects with schematics &amp; layouts
 - [ZYNQ SDR](https://github.com/kangyuzhe666/ZYNQ7010-7020_AD9363) - ZYNQ + AD9363 SDR.
 - [LoRaWAN Cubesat](https://github.com/lucasliano/lorawan_cubesat) - Cubesat submodule for a LoRaWAN Gateway.
 - [rocketbeacon](https://github.com/ElvinC/rocketbeacon) - sub-GHz radio beacon for amateur rocketry.
+- [HackRF](https://github.com/greatscottgadgets/hackrf) - Famous Low-cost SDR.
 
 <a id="keyboards"></a>
 ## ⌨️ Keyboards
@@ -97,6 +98,7 @@ A curated list of awesome open-source PCB projects with schematics &amp; layouts
 - [HDLab](https://github.com/alialaei1/HDLab-FPGA-Development-Board) - FPGA development platform.
 - [Basic ECP5 PCB](https://github.com/mattvenn/basic-ecp5-pcb) - Lattice ECP5 based Dev board.
 - [ULX3S](https://github.com/emard/ulx3s) - Lattice ECP5 PCB with an ESP32.
+- [SoldierCrab](https://github.com/apfaudio/soldiercrab) - FPGA SOM for use in high-speed audio and USB applications.
 
 <a id="data-acquisition-and-measurement"></a>
 ## 🔬 Data Acquisition and Measurement 🔍
@@ -108,6 +110,7 @@ A curated list of awesome open-source PCB projects with schematics &amp; layouts
 - [Logic Analyzer](https://github.com/perehinik/Logic_Analyzer_PCB) - FPGA based logic analyzer PCB.
 - [VNA](https://github.com/xaxaxa-dev/vna) - Simple vector network analyzer with software.
 - [Probe-Scope](https://github.com/probe-scope/Probe-Scope-PCB) - 60MHz 250Msps USB oscilloscope.
+- [4Ch ADC Module](https://github.com/bcancinov/4-channel-adc-module) - 4 channel ADC module daughterboard for a Zynq module. 
 
 <a id="retro-projects"></a>
 ## 💾 Retro Projects
@@ -121,6 +124,7 @@ A curated list of awesome open-source PCB projects with schematics &amp; layouts
 
 <a id="miscellaneous"></a>
 ## Miscellaneous
+- [Pi.MX8 SoM](https://github.com/OV-Tech-GmbH/Pi.MX8) - i.MX8 based SOM with detailed documentation.
 - [Fanpico](https://github.com/tjko/fanpico) - Raspberry Pico based programmable PWM fan controller. 
 - [OpenPixel Risc-V Mouse PCB](https://github.com/MilitisTemplarii/OpenPixel-Risc-V-Mouse-PCB) - CH32V305 based high-end gaming mouse PCB.
 - [RP2040 SmartWatch](https://github.com/MiscellaneousEngineer/RP2040-SM-PCB) - RP2040 based smartwatch.
@@ -145,7 +149,7 @@ A curated list of awesome open-source PCB projects with schematics &amp; layouts
 - [NOVA34](https://github.com/silvioviscuso/nova34) - i.MX 8M based linux board.
 - [Bigpine](https://github.com/jdbrinton/bigpine-remote-camera) - STM32F7 based remote camera.
 - [Icepi SBC](https://github.com/cheyao/icepi-sbc) - Low-cost linux-capable SBC based on the H3 CPU.
-
+- [QSBC-ZERO](https://github.com/qfreiman/qsbc-zero) - i.MX6ULL Single Board Computer.
 
 ## Other Repositories
 - [Music PCBs](https://github.com/RWLPedal/music-pcbs) - A list of effect pedals an other audio related PCBs.
