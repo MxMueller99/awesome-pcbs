@@ -8,6 +8,7 @@ A curated list of awesome open-source PCB projects with schematics &amp; layouts
 - [RF and Wireless](#rf-and-wireless)
 - [Keyboards](#keyboards)
 - [Robotics and Motor Control](#robotics-and-motor-control)
+- [Carrier Boards](#carrier-boards)
 - [Flight Controllers](#flight-controllers)
 - [IoT](#iot)
 - [FPGA](#fpga)
@@ -72,12 +73,21 @@ A curated list of awesome open-source PCB projects with schematics &amp; layouts
 ## 🤖 Robotics and Motor Control
 - [Sumec](https://github.com/bismarx-v1/Sumec-MiniSumo-HW/tree/main) - Autonomous MiniSumo robot.
 - [Leviathan](https://github.com/MotorDynamicsLab/Leviathan) - Custom controller board for Voron 3d printers.
+- [Sailor Hat](https://github.com/brucetsao/SH-RPi-hardware) - Power management and CAN bus controller board for marine and automotive use.
+
+<a id="carrier-boards"></a>
+## 🧩 Carrier Boards
+- [LattePanda MU ITX Carrier Board](https://github.com/Donderstraal/Lattepanda-MU-Nano-ITX-carrier-board) - Carrier board for the Latte Panda Mu.
+- [Snapdragon 845 Baseboard](https://github.com/antmicro/snapdragon-845-baseboard) - Carrier board for the Quectel SA800U-WF SoM.
+- [CM5 MINIMA REV2](https://github.com/piecol/CM5_MINIMA_REV2) - Carrier board for the CM5.
+- [HALPI2](https://github.com/hatlabs/HALPI2-hardware) - CM5 carrier for marine and industrial embedded applications.
 
 <a id="flight-controllers"></a>
 ## 🚀 Flight Controllers
 - [Flapjack](https://github.com/Caleb646/Flapjack/tree/main) - STM32H7 based VTOL drone platform.
 - [DragonFlyte](https://github.com/raphaelchang/dragonflyte-hardware) - i.MX 6SoloX based flight computer.
 - [MiniRex](https://github.com/mathieupommery/MINIREX_G473) - STM32G473 based flight controller.
+- [TeleSTERN](https://github.com/shorlee/TeleSTERN) - Rocketry Flight Computer.
 
 <a id="iot"></a>
 ## 🛜 IoT
@@ -99,6 +109,7 @@ A curated list of awesome open-source PCB projects with schematics &amp; layouts
 - [Basic ECP5 PCB](https://github.com/mattvenn/basic-ecp5-pcb) - Lattice ECP5 based Dev board.
 - [ULX3S](https://github.com/emard/ulx3s) - Lattice ECP5 PCB with an ESP32.
 - [SoldierCrab](https://github.com/apfaudio/soldiercrab) - FPGA SOM for use in high-speed audio and USB applications.
+- [Zynqinator](https://github.com/rkarl2/Zynqinator/tree/main) - Zynq-7020 Vision Test Board.
 
 <a id="data-acquisition-and-measurement"></a>
 ## 🔬 Data Acquisition and Measurement 🔍
@@ -138,8 +149,6 @@ A curated list of awesome open-source PCB projects with schematics &amp; layouts
 - [Bitaxe](https://github.com/skot/bitaxe) - ESP32 based bitcoin miner utilizing the BM1366 ASIC.
 - [emberOne/00](https://github.com/256foundation/emberone00-pcb) - ASIC Bitcoin mining hashboard.
 - [LattePanda Mu](https://github.com/LattePandaTeam/LattePanda-Mu) - X86 compute module.
-- [LattePanda MU ITX Carrier Board](https://github.com/Donderstraal/Lattepanda-MU-Nano-ITX-carrier-board) - Carrier board for the Latte Panda Mu.
-- [Snapdragon 845 Baseboard](https://github.com/antmicro/snapdragon-845-baseboard) - Carrier board for the Quectel SA800U-WF SoM.
 - [Pi In The Skyy](https://github.com/neatstranger/Pi-In-The-Skyy) - PoE powered camera based on the Raspberry Pi CM4.
 - [Linux Capable Business Card](https://github.com/ts-manuel/Linux-Capable-Business-Card) - AT91SAM9N12 based business card.
 - [iMX8M mini](https://github.com/ArmanArvand/iMX8M_mini_Ref_Hardware_AAR) - i.MX 8M Mini SOM board.
@@ -150,6 +159,7 @@ A curated list of awesome open-source PCB projects with schematics &amp; layouts
 - [Bigpine](https://github.com/jdbrinton/bigpine-remote-camera) - STM32F7 based remote camera.
 - [Icepi SBC](https://github.com/cheyao/icepi-sbc) - Low-cost linux-capable SBC based on the H3 CPU.
 - [QSBC-ZERO](https://github.com/qfreiman/qsbc-zero) - i.MX6ULL Single Board Computer.
+- [Programmable LED Panel Board](https://github.com/antmicro/programmable-led-panel) - 10x14 LED matrix panel.
 
 ## Other Repositories
 - [Music PCBs](https://github.com/RWLPedal/music-pcbs) - A list of effect pedals an other audio related PCBs.
