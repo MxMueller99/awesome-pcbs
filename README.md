@@ -29,6 +29,7 @@ A curated list of awesome open-source PCB projects with schematics &amp; layouts
 - [STM32F4xx Mixed Signal](https://github.com/amrithHN/stm32f4xx-mixed-signal-mutlilayer-pcb) - STM32F407vg based mixed signal Dev board.
 - [Mixed Signal Controller](https://github.com/Abdelrhman20khaled/Embedded-Mixed-Signal-Controller-for-Audio-and-Motor-Systems) - STM32F407 based mixed signal board with Ethernet and a 24-bit DAC/ADC.
 - [M5Stack CORE2](https://github.com/sagar-koirala/M5Stack-CORE2-PCB-RE) - Reverse-engineered PCB of the M5Stack CORE2 dev kit.
+- [ESP32-C3 Dev Board](https://github.com/Prateek-elec/esp-devboard-prateek) - ESP32-C3 board with native USB-C, LiPo charging and GPIO breakout.
 
 <a id="power"></a>
 ## 🔌 Power 
@@ -36,6 +37,8 @@ A curated list of awesome open-source PCB projects with schematics &amp; layouts
 - [BSC HW](https://github.com/shining-man/bsc_hw) - Battery safety contoller for DIY batteries.
 - [HV AMP 8CH](https://github.com/sinara-hw/HV_AMP_8CH) - +/-200V 8 channel HV amplifier.
 - [10A-LinearPowerSupply](https://github.com/vazeri/10A-LinearPowerSupply) - Linear power supply boards.
+- [USB-C LiPo Charger](https://github.com/Prateek-elec/usb-c-lipo-charger-pcb) - 19 x 30 mm TP4056 1S charger with DW01A battery protection.
+- [IP5310 Power Bank Module](https://github.com/Prateek-elec/ip5310-power-bank-module) - 30 x 30 mm 1S power bank with 5 V boost and two 3.3 V buck-boost rails.
 
 <a id="audio"></a>
 ## 🔉 Audio
@@ -57,6 +60,7 @@ A curated list of awesome open-source PCB projects with schematics &amp; layouts
 - [LoRaWAN Cubesat](https://github.com/lucasliano/lorawan_cubesat) - Cubesat submodule for a LoRaWAN Gateway.
 - [rocketbeacon](https://github.com/ElvinC/rocketbeacon) - sub-GHz radio beacon for amateur rocketry.
 - [HackRF](https://github.com/greatscottgadgets/hackrf) - Famous Low-cost SDR.
+- [ELRS Receiver](https://github.com/Prateek-elec/elrs-receiver-pcb) - ExpressLRS 2.4 GHz RC receiver with ESP8285 and SX1280.
 
 <a id="keyboards"></a>
 ## ⌨️ Keyboards
@@ -74,6 +78,7 @@ A curated list of awesome open-source PCB projects with schematics &amp; layouts
 - [Sumec](https://github.com/bismarx-v1/Sumec-MiniSumo-HW/tree/main) - Autonomous MiniSumo robot.
 - [Leviathan](https://github.com/MotorDynamicsLab/Leviathan) - Custom controller board for Voron 3d printers.
 - [Sailor Hat](https://github.com/brucetsao/SH-RPi-hardware) - Power management and CAN bus controller board for marine and automotive use.
+- [Single-Channel BLDC ESC](https://github.com/Prateek-elec/single-channel-bldc-esc) - STM32G431 + DRV8300 brushless motor ESC with current and back-EMF sensing.
 
 <a id="carrier-boards"></a>
 ## 🧩 Carrier Boards
@@ -88,6 +93,7 @@ A curated list of awesome open-source PCB projects with schematics &amp; layouts
 - [DragonFlyte](https://github.com/raphaelchang/dragonflyte-hardware) - i.MX 6SoloX based flight computer.
 - [MiniRex](https://github.com/mathieupommery/MINIREX_G473) - STM32G473 based flight controller.
 - [TeleSTERN](https://github.com/shorlee/TeleSTERN) - Rocketry Flight Computer.
+- [STM32F405 Flight Controller](https://github.com/Prateek-elec/custom-flight-controller-pcb) - STM32F405 drone flight controller with ICM-42688-P IMU, BMP388 barometer, MAX7456 OSD and blackbox flash.
 
 <a id="iot"></a>
 ## 🛜 IoT
@@ -122,6 +128,7 @@ A curated list of awesome open-source PCB projects with schematics &amp; layouts
 - [VNA](https://github.com/xaxaxa-dev/vna) - Simple vector network analyzer with software.
 - [Probe-Scope](https://github.com/probe-scope/Probe-Scope-PCB) - 60MHz 250Msps USB oscilloscope.
 - [4Ch ADC Module](https://github.com/bcancinov/4-channel-adc-module) - 4 channel ADC module daughterboard for a Zynq module. 
+- [16-Channel Thermocouple Logger](https://github.com/Prateek-elec/16ch-thermocouple-logger-pcb) - 16-channel thermocouple logger with isolated RS-485 and LCD.
 
 <a id="retro-projects"></a>
 ## 💾 Retro Projects
