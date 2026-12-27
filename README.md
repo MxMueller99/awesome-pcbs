@@ -29,6 +29,7 @@ A curated list of awesome open-source PCB projects with schematics &amp; layouts
 - [STM32F4xx Mixed Signal](https://github.com/amrithHN/stm32f4xx-mixed-signal-mutlilayer-pcb) - STM32F407vg based mixed signal Dev board.
 - [Mixed Signal Controller](https://github.com/Abdelrhman20khaled/Embedded-Mixed-Signal-Controller-for-Audio-and-Motor-Systems) - STM32F407 based mixed signal board with Ethernet and a 24-bit DAC/ADC.
 - [M5Stack CORE2](https://github.com/sagar-koirala/M5Stack-CORE2-PCB-RE) - Reverse-engineered PCB of the M5Stack CORE2 dev kit.
+- [ESP32-C3 Dev Board](https://github.com/Prateek-elec/esp-devboard-prateek) - ESP32-C3 board with native USB-C, LiPo charging and GPIO breakout.
 
 <a id="power"></a>
 ## 🔌 Power 
@@ -36,6 +37,7 @@ A curated list of awesome open-source PCB projects with schematics &amp; layouts
 - [BSC HW](https://github.com/shining-man/bsc_hw) - Battery safety contoller for DIY batteries.
 - [HV AMP 8CH](https://github.com/sinara-hw/HV_AMP_8CH) - +/-200V 8 channel HV amplifier.
 - [10A-LinearPowerSupply](https://github.com/vazeri/10A-LinearPowerSupply) - Linear power supply boards.
+- [USB-C LiPo Charger](https://github.com/Prateek-elec/usb-c-lipo-charger-pcb) - TP4056 1S charger with DW01A battery protection.
 
 <a id="audio"></a>
 ## 🔉 Audio
@@ -88,6 +90,7 @@ A curated list of awesome open-source PCB projects with schematics &amp; layouts
 - [DragonFlyte](https://github.com/raphaelchang/dragonflyte-hardware) - i.MX 6SoloX based flight computer.
 - [MiniRex](https://github.com/mathieupommery/MINIREX_G473) - STM32G473 based flight controller.
 - [TeleSTERN](https://github.com/shorlee/TeleSTERN) - Rocketry Flight Computer.
+- [STM32F405 Flight Controller](https://github.com/Prateek-elec/custom-flight-controller-pcb) - STM32F405 drone flight controller.
 
 <a id="iot"></a>
 ## 🛜 IoT
@@ -121,7 +124,7 @@ A curated list of awesome open-source PCB projects with schematics &amp; layouts
 - [Logic Analyzer](https://github.com/perehinik/Logic_Analyzer_PCB) - FPGA based logic analyzer PCB.
 - [VNA](https://github.com/xaxaxa-dev/vna) - Simple vector network analyzer with software.
 - [Probe-Scope](https://github.com/probe-scope/Probe-Scope-PCB) - 60MHz 250Msps USB oscilloscope.
-- [4Ch ADC Module](https://github.com/bcancinov/4-channel-adc-module) - 4 channel ADC module daughterboard for a Zynq module. 
+- [4Ch ADC Module](https://github.com/bcancinov/4-channel-adc-module) - 4 channel ADC module daughterboard for a Zynq module.
 
 <a id="retro-projects"></a>
 ## 💾 Retro Projects
