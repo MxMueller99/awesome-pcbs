@@ -30,6 +30,7 @@ A curated list of awesome open-source PCB projects with schematics &amp; layouts
 - [Mixed Signal Controller](https://github.com/Abdelrhman20khaled/Embedded-Mixed-Signal-Controller-for-Audio-and-Motor-Systems) - STM32F407 based mixed signal board with Ethernet and a 24-bit DAC/ADC.
 - [M5Stack CORE2](https://github.com/sagar-koirala/M5Stack-CORE2-PCB-RE) - Reverse-engineered PCB of the M5Stack CORE2 dev kit.
 - [ESP32-C3 Dev Board](https://github.com/Prateek-elec/esp-devboard-prateek) - ESP32-C3 board with native USB-C, LiPo charging and GPIO breakout.
+- [FEMTO](https://github.com/mfolejewski/FEMTO) - Ultra compact RP2040 module.
 
 <a id="power"></a>
 ## 🔌 Power 
@@ -38,6 +39,8 @@ A curated list of awesome open-source PCB projects with schematics &amp; layouts
 - [HV AMP 8CH](https://github.com/sinara-hw/HV_AMP_8CH) - +/-200V 8 channel HV amplifier.
 - [10A-LinearPowerSupply](https://github.com/vazeri/10A-LinearPowerSupply) - Linear power supply boards.
 - [USB-C LiPo Charger](https://github.com/Prateek-elec/usb-c-lipo-charger-pcb) - TP4056 1S charger with DW01A battery protection.
+- [LibreSolar MPPT 2420 HC](https://github.com/LibreSolar/mppt-2420-hc) - MPPT charge controller with HS load switch and CAN.
+- [PoE USB-C PD Converter](https://github.com/antmicro/poe-usb-c-pd-converter) - PoE to USB-C Power Delivery Adapter.
 
 <a id="audio"></a>
 ## 🔉 Audio
@@ -83,6 +86,8 @@ A curated list of awesome open-source PCB projects with schematics &amp; layouts
 - [Snapdragon 845 Baseboard](https://github.com/antmicro/snapdragon-845-baseboard) - Carrier board for the Quectel SA800U-WF SoM.
 - [CM5 MINIMA REV2](https://github.com/piecol/CM5_MINIMA_REV2) - Carrier board for the CM5.
 - [HALPI2](https://github.com/hatlabs/HALPI2-hardware) - CM5 carrier for marine and industrial embedded applications.
+- [COM Express 7 Baseboard](https://github.com/antmicro/com-express-7-baseboard) - COM Express 7 module baseboard.
+- [Jetson Orin Baseboard](https://github.com/antmicro/jetson-orin-baseboard) - Carrier board for NVIDIA Jetson Orin Nano and NX modules.
 
 <a id="flight-controllers"></a>
 ## 🚀 Flight Controllers
@@ -113,6 +118,10 @@ A curated list of awesome open-source PCB projects with schematics &amp; layouts
 - [ULX3S](https://github.com/emard/ulx3s) - Lattice ECP5 PCB with an ESP32.
 - [SoldierCrab](https://github.com/apfaudio/soldiercrab) - FPGA SOM for use in high-speed audio and USB applications.
 - [Zynqinator](https://github.com/rkarl2/Zynqinator/tree/main) - Zynq-7020 Vision Test Board.
+- [ButterStick](https://github.com/butterstick-fpga/butterstick-hardware) - Lattice ECP5 FPGA board with DDR3L, Gbit Ethernet and SERDES.
+- [OrangeCrab](https://github.com/orangecrab-fpga/orangecrab-hardware) - Compact Lattice ECP5 FPGA dev board with DDR3L.
+- [PolarFire SoM](https://github.com/antmicro/polarfire-som) - Microchip PolarFire RISC-V FPGA based SOM.
+- [RDIMM DDR5 Tester](https://github.com/antmicro/rdimm-ddr5-tester) - Data Center DDR5 memory testing platform.
 
 <a id="data-acquisition-and-measurement"></a>
 ## 🔬 Data Acquisition and Measurement 🔍
@@ -125,6 +134,10 @@ A curated list of awesome open-source PCB projects with schematics &amp; layouts
 - [VNA](https://github.com/xaxaxa-dev/vna) - Simple vector network analyzer with software.
 - [Probe-Scope](https://github.com/probe-scope/Probe-Scope-PCB) - 60MHz 250Msps USB oscilloscope.
 - [4Ch ADC Module](https://github.com/bcancinov/4-channel-adc-module) - 4 channel ADC module daughterboard for a Zynq module.
+- [ThunderScope](https://github.com/EEVengers/ThunderScope) - Four-channel 1 GSPS oscilloscope with Thunderbolt.
+- [LibreVNA](https://github.com/jankae/LibreVNA) - 100 kHz to 6 GHz two-port vector network analyzer.
+- [OpenAXES](https://github.com/OpenAXES-IMU/OpenAXES) - Precision wireless miniature IMU.
+- [ICT Baseboard](https://github.com/antmicro/ict-baseboard) - In-Circuit testing baseboard.
 
 <a id="retro-projects"></a>
 ## 💾 Retro Projects
@@ -163,6 +176,7 @@ A curated list of awesome open-source PCB projects with schematics &amp; layouts
 - [Icepi SBC](https://github.com/cheyao/icepi-sbc) - Low-cost linux-capable SBC based on the H3 CPU.
 - [QSBC-ZERO](https://github.com/qfreiman/qsbc-zero) - i.MX6ULL Single Board Computer.
 - [Programmable LED Panel Board](https://github.com/antmicro/programmable-led-panel) - 10x14 LED matrix panel.
+- [Thunderbolt PCIe Adapter](https://github.com/antmicro/thunderbolt-pcie-adapter) - Thunderbolt 3 to PCIe adapter.
 
 ## Other Repositories
 - [Music PCBs](https://github.com/RWLPedal/music-pcbs) - A list of effect pedals an other audio related PCBs.
